@@ -19,4 +19,10 @@ developing innovative AI solutions and web technologies, with a focus on contrib
 </p>
 
 ### Socials
+<a href="https://www.linkedin.com/in/hebbar-sherya">
+  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<a href="https://github.com/shreya6789">
+  <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</a>
 
